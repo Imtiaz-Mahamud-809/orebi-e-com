@@ -25,7 +25,7 @@ const Countclick = () => {
           onClick={handleDecrement}
           disabled={count === 0}
         >
-        <SlMagnifierRemove  className="text-[#2E2B1C] gap-5"/> Decrement--
+        <SlMagnifierRemove  className="text-[#2E2B1C] "/> Decrement--
         </button>
         <h2 className="bg-[#19B1A3] text-black text-6xl inline-block p-4 mb-4  opacity-70">
           {count}
